@@ -1,89 +1,61 @@
-# AI-Powered-Fraud-Detection
-A machine learning project for detecting fraudulent SWIFT transactions using classification models and feature engineering on real-world-style banking data.
-## Project Structure
+# AI-Powered Fraud Detection
+
+A notebook-based machine learning project for classifying potentially fraudulent SWIFT transactions using spreadsheet datasets, feature engineering, and supervised learning.
+
+## Workflow
+
+- Load and clean transaction data from Excel files.
+- Prepare numerical and categorical features.
+- Explore class imbalance and model performance.
+- Compare classifiers and tune KNN and Random Forest parameters.
+- Evaluate accuracy, ROC-AUC, and fraud-class F1 score.
+- Export a selected model with Joblib.
+
+## Local setup
+
+Use Python 3 and a virtual environment.
+
+```bash
+git clone https://github.com/venkatvellapalem/AI-Powered-Fraud-Detection.git
+cd AI-Powered-Fraud-Detection
+python -m venv .venv
 ```
-AI-Powered-Fraud-Detection/
-│
-├─ main.ipynb                # Main Jupyter notebook containing the code and analysis
-├─ requirements.txt          # List of Python dependencies needed to run the project
-├─ data/                     # Folder containing the dataset files
-│   ├─ BankA_SWIFT_Training_Dataset_Full.xlsx  # Training dataset
-│   └─ BankA_SWIFT_Testing_Dataset_Full.xlsx   # Testing dataset
-├─ LICENSE                   # MIT LICENSE
-└─ .gitignore
+
+Activate the environment with `source .venv/bin/activate` on macOS or Linux, or `.venv\Scripts\Activate.ps1` in Windows PowerShell.
+
+```bash
+python -m pip install -r requirements.txt
+python -m pip install notebook openpyxl imbalanced-learn
+jupyter notebook main.ipynb
 ```
-## Features
 
-* **Data Loading & Cleaning**: Reads and preprocesses `.xlsx` SWIFT transaction data.
-* **Missing Value Handling**: Imputes missing values using forward fill and mean imputation.
-* **Class Imbalance Handling**: Addresses imbalance using oversampling (SMOTE).
-* **Feature Engineering**: Encodes categorical features (`LabelEncoder`) and scales numerical features (`StandardScaler`).
-* **Model Training**: Implements multiple ML classifiers.
-* **Hyperparameter Tuning**: Optimizes KNN and Random Forest models using `GridSearchCV`.
-* **Model Evaluation**: Assesses models using Accuracy, ROC-AUC, and F1-Score.
-* **Model Saving**: Saves the best performing model (`best_model.pkl`) using `joblib`.
+The additional packages support the notebook interface, Excel input, and SMOTE. Run notebook cells in order and review dataset paths before training.
 
-## Installation 
+## Project structure
 
-1.  **Clone the repository:**
-    ```
-    git clone https://github.com/venkatvellapalem/AI-Powered-Fraud-Detection.git
-    ```
-    ```
-    cd AI-Powered-Fraud-Detection
-    ```
+| Path | Purpose |
+| --- | --- |
+| `main.ipynb` | Analysis, training, and evaluation |
+| `requirements.txt` | Core Python dependencies |
+| `data/BankA_SWIFT_Training_Dataset_Full.xlsx` | Training dataset |
+| `data/BankA_SWIFT_Test_Dataset.xlsx` | Test dataset |
 
-2.  **Create and activate a virtual environment (recommended):**
-    ```
-    python -m venv venv
-    ```
-    #### On Windows:
-    ```
-    .\venv\Scripts\activate
-    ```
-    #### On macOS/Linux:
-    ```
-    source venv/bin/activate
-    ```
+## Reported results
 
-4.  **Install dependencies:**
-    ```bash
-    pip install -r requirements.txt
-    ```
+The original project write-up reports the following approximate results for tuned KNN:
 
-## Usage 
+| Metric | Reported value |
+| --- | --- |
+| Accuracy | 81% |
+| ROC-AUC | 0.75 |
+| Fraud-class F1 score | 0.67 |
 
-1.  Ensure the dataset files are present in the `data/` folder.
-2.  Launch Jupyter Notebook or Jupyter Lab:
-   
-    ```
-    jupyter notebook main.ipynb
-    ```
-    or
-    ```
-    jupyter lab main.ipynb
-    ```
-4.  Run the notebook cells sequentially to execute the analysis and model training.
-
-## Results
-
-The **tuned K-Nearest Neighbors (KNN)** model achieved the best overall performance on the test set:
-
-| Metric                   | Score  |
-| :----------------------- | :----- |
-| Accuracy                 | ~81%   |
-| ROC-AUC                  | ~0.75  |
-| F1-Score (Fraud Class 1.0) | ~0.67  |
-
-## License
-
-Distributed under the MIT License. See `LICENSE` for more information
+These are recorded project results, not a new benchmark run. Scores depend on preprocessing, data splits, and evaluation settings. The notebook is an educational experiment and has not established suitability for production financial decisions.
 
 ## Authors
 
-* **Venkat Vellapalem**
-    * GitHub: [Venkat Vellpalem](https://github.com/venkatvellapalem)
-    * LinkedIn: [Venkat Vellapalem](https://linkedin.com/in/venkatvellapalem)
-* **Are Imanth**
-    * GitHub: [Are Imanth](https://github.com/AreImanth)
-    * LinkedIn: [Are Imanth](https://www.linkedin.com/in/imanth-a-45b9642ba/)
+[Venkat Vellapalem](https://github.com/venkatvellapalem) and [Are Imanth](https://github.com/AreImanth).
+
+## License
+
+[MIT](LICENSE).
