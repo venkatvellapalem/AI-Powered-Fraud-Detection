@@ -1,6 +1,19 @@
+<div align="center">
+
 # AI-Powered Fraud Detection
 
-A notebook-based machine learning project for classifying potentially fraudulent SWIFT transactions using spreadsheet datasets, feature engineering, and supervised learning.
+A machine learning notebook that classifies potentially fraudulent SWIFT transactions.
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-2463EB?style=flat-square)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/venkatvellapalem/AI-Powered-Fraud-Detection?style=flat-square&color=2463EB)](https://github.com/venkatvellapalem/AI-Powered-Fraud-Detection/commits/main)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-C75B12?style=flat-square&logo=jupyter&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-C4640A?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-136F9E?style=flat-square) ![CatBoost](https://img.shields.io/badge/CatBoost-7A5C00?style=flat-square)
+
+<a href="main.ipynb"><img src="https://img.shields.io/badge/Notebook-2463EB?style=for-the-badge" alt="Notebook" height="28"></a>
+<a href="#reported-results"><img src="https://img.shields.io/badge/Results-14243D?style=for-the-badge" alt="Results" height="28"></a>
+<a href="#local-setup"><img src="https://img.shields.io/badge/Setup-14243D?style=for-the-badge" alt="Setup" height="28"></a>
+
+</div>
 
 ## Workflow
 
